@@ -17,3 +17,6 @@ var decisionTree = new DecisionQuery<EmployeeInfo, BonusCalculation>
 
 var graph = decisionTree.RenderToString();
 ```
+
+Image render:
+![Diagram](https://i.imgur.com/j7KHMt8.png)
